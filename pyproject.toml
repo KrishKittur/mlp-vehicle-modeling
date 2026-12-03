@@ -1,0 +1,18 @@
+[project]
+name = "mlp-vehicle-modeling"
+version = "0.1.0"
+description = "Data-driven vehicle dynamics model trained on HyTech car logs"
+requires-python = ">=3.14"
+dependencies = [
+    "jax==0.10.1",
+    "jaxlib==0.10.1",
+    "numpy==2.4.6",
+    "mcap>=1.2",
+    "protobuf>=7.35.1",
+]
+
+[project.optional-dependencies]
+cuda = [
+    "jax-cuda12-pjrt==0.10.1; sys_platform == 'linux' and platform_machine == 'x86_64'",
+    "jax-cuda12-plugin==0.10.1; sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
